@@ -2034,3 +2034,17 @@ Caused by error in `path_to_connection()`:
 2026-12-05 19:12:56 | Starting 13_player_headshots.R 
 2026-12-05 19:12:57 | Completed 13_player_headshots.R 
 2026-12-05 19:12:57 | Pioneer Scout refresh completed successfully 
+2026-12-06 19:12:14 | Pioneer Scout refresh started 
+2026-12-06 19:12:14 | Starting 01_data_collection.R 
+2026-12-06 19:13:12 | Completed 01_data_collection.R 
+2026-12-06 19:13:12 | Starting 02_data_cleaning.R 
+2026-12-06 19:13:13 | Completed 02_data_cleaning.R 
+2026-12-06 19:13:13 | Starting 03_feature_engineering.R 
+2026-12-06 19:13:13 | Completed 03_feature_engineering.R 
+2026-12-06 19:13:13 | Starting 04_model_training.R 
+2026-12-06 19:13:13 | Completed 04_model_training.R 
+2026-12-06 19:13:13 | Starting 05_model_validation.R 
+2026-12-06 19:13:13 | Completed 05_model_validation.R 
+2026-12-06 19:13:13 | Starting 13_player_headshots.R 
+2026-12-06 19:13:15 | Completed 13_player_headshots.R 
+2026-12-06 19:13:15 | Pioneer Scout refresh completed successfully 
