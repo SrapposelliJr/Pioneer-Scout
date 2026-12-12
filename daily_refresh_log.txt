@@ -2104,3 +2104,17 @@ Caused by error in `path_to_connection()`:
 2026-12-11 04:20:43 | Starting 13_player_headshots.R 
 2026-12-11 04:20:45 | Completed 13_player_headshots.R 
 2026-12-11 04:20:45 | Pioneer Scout refresh completed successfully 
+2026-12-12 04:05:32 | Pioneer Scout refresh started 
+2026-12-12 04:05:32 | Starting 01_data_collection.R 
+2026-12-12 04:06:29 | Completed 01_data_collection.R 
+2026-12-12 04:06:29 | Starting 02_data_cleaning.R 
+2026-12-12 04:06:30 | Completed 02_data_cleaning.R 
+2026-12-12 04:06:30 | Starting 03_feature_engineering.R 
+2026-12-12 04:06:30 | Completed 03_feature_engineering.R 
+2026-12-12 04:06:30 | Starting 04_model_training.R 
+2026-12-12 04:06:30 | Completed 04_model_training.R 
+2026-12-12 04:06:30 | Starting 05_model_validation.R 
+2026-12-12 04:06:30 | Completed 05_model_validation.R 
+2026-12-12 04:06:30 | Starting 13_player_headshots.R 
+2026-12-12 04:06:31 | Completed 13_player_headshots.R 
+2026-12-12 04:06:31 | Pioneer Scout refresh completed successfully 
